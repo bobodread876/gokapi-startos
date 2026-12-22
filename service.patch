@@ -5546,3 +5546,44 @@ diff --git a/internal/webserver/web/static/js/min/admin.min.22c2879918.js b/inte
  	"github.com/forceu/gokapi/internal/configuration"
  	"github.com/forceu/gokapi/internal/configuration/database"
  	"github.com/forceu/gokapi/internal/encryption"
+--- a/internal/webserver/fileupload/FileUpload.go
++++ b/internal/webserver/fileupload/FileUpload.go
+@@ -174,17 +174,10 @@
+ 		unlimitedTime = true
+ 	}
+ 
+-	var isEnd2End bool
+-	var realSize int64
+ 	if values.Get("isE2E") == "true" {
+-		isEnd2End = true
+-		realSizeStr := values.Get("realSize")
+-		realSize, err = strconv.ParseInt(realSizeStr, 10, 64)
+-		if err != nil {
+-			return models.UploadParameters{}, err
+-		}
++		return models.UploadParameters{}, errors.New("this package does not support client-side encryption")
+ 	}
+-	return CreateUploadConfig(allowedDownloadsInt, expiryDaysInt, password, unlimitedTime, unlimitedDownload, isEnd2End, realSize, ""), nil
++	return CreateUploadConfig(allowedDownloadsInt, expiryDaysInt, password, unlimitedTime, unlimitedDownload, false, 0, ""), nil
+ }
+ 
+ type formOrHeader interface {
+--- a/internal/webserver/api/routing.go
++++ b/internal/webserver/api/routing.go
+@@ -670,12 +670,11 @@
+ 
+ func (p *paramChunkComplete) ProcessParameter(_ *http.Request) error {
+ 
++	if p.IsE2E {
++		return errors.New("this package does not support client-side encryption")
++	}
+ 	if !p.foundHeaders["realsize"] {
+-		if !p.IsE2E {
+-			p.RealSize = p.FileSize
+-		} else {
+-			return errors.New("e2e set, but realsize not submitted")
+-		}
++		p.RealSize = p.FileSize
+ 	}
+ 
+ 	if p.AllowedDownloads == 0 {

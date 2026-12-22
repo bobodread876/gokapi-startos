@@ -1,12 +1,12 @@
 {
   "binaries": {
-    "amd64": "7c5c076faafd8c802f05cacd0bc784e1558359ccd8dea632d354cce90ffa6247",
-    "arm64": "49f3ca356bf6cdfb0504489fcb1066b356b0dab0d101a536ea425e3276e68ed3"
+    "amd64": "533cf444c41dc17a33e456b28e7266739b207ee5311a2824b3ba63801703712e",
+    "arm64": "76eba73e5789df360820320726f030bc6ffe72d423074e20521ebe4c5ab909fc"
   },
   "commit": "9a4b289c604198c05589e34314e889d2c25386d8",
   "files": {
     "browser.inventory.json": "e3b732017e81cd6c52c3404e0f95ccf95d1d7a66151714f0ea619754874d9ab1",
-    "browser.sources.json": "115b2db41aafacd17db52ebaf10d658d141cfe797bd0913af4c4129d5635f4cd",
+    "browser.sources.json": "a21b0b4aa2485f49a15a040dd26894116f1ca780c15eeffaf7435748ee349f52",
     "notices/Go-LICENSE": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad",
     "notices/github.com-Kodeworks-golang-image-ico-LICENSE": "dd26a7abddd02e2d0aba97805b31f248ef7835d9e10da289b22e3b8ab78b324d",
     "notices/github.com-NYTimes-gziphandler-LICENSE": "2252a5b1e2b1d3663b53ea77051b8ed065cb9270a3d1174d5d6ead8a2de051b6",
@@ -48,7 +48,7 @@
     "notices/modernc.org-memory-LICENSE-MMAP-GO": "c2eba69f20d05414538c3a5df7694dde392e065ff70882e1625e90f5d6659fff",
     "notices/modernc.org-sqlite-LICENSE": "c6fe05491a60ae13bcd223088d2705e36dede24e5587226231d2459ada5c4822",
     "resolved.mod": "3a5cc3ac2e1b1958156ef7a032ae43201ea8aa5dbe24805abafeb232e94e7b52",
-    "service.patch": "dad2d980c5b627b9e57a9b42f3806f6f951e974d5b2fd539e85c33b96f9c482b"
+    "service.patch": "c02a293e7e2a4f41891ab78d4711000c191f92c8b0454f9511757ef811214ee1"
   },
   "id": "gokapi",
   "metadata": {

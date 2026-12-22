@@ -24,3 +24,13 @@ Record the SHA-256 of the rebased patch in `files["service.patch"]`. Update the 
 package release tag, using an underscore before the package revision.
 Refresh `LICENSE` from upstream `LICENSE.md` and `icon.png` from
 `internal/webserver/web/static/defaultFavicon.png` if either changed.
+
+## Atoll release checks
+
+Build each release from a clean checkout, including after changes to the
+dependency lock, notices, web assets or patches. A local SDK build may
+otherwise reuse an earlier archive. Check the manifest commit and compare
+every file in each signed image with the reviewed build inputs. Scan both
+architectures, the browser dependencies and the wrapper. Resolve all
+known CVEs and unverified components before release. Re-test the installed
+service, its permissions, restart and clean backup restore on both CPUs.
