@@ -1,0 +1,140 @@
+{
+  "name": "gokapi-browser-inventory",
+  "version": "2.2.4",
+  "lockfileVersion": 3,
+  "requires": true,
+  "packages": {
+    "": {
+      "name": "gokapi-browser-inventory",
+      "version": "2.2.4",
+      "dependencies": {
+        "@popperjs/core": "2.11.8",
+        "bootstrap": "5.3.2",
+        "bootstrap-icons": "1.13.1",
+        "clipboard": "2.0.11",
+        "core-js": "3.9.0",
+        "datatables.net": "1.13.1",
+        "datatables.net-bs5": "1.13.1",
+        "datatables.net-dt": "1.13.1",
+        "datatables.net-fixedheader-bs5": "3.3.1",
+        "datatables.net-responsive-bs5": "2.4.0",
+        "datatables.net-searchpanes-bs5": "2.1.0",
+        "dropzone": "5.9.2",
+        "flatpickr": "4.6.13",
+        "jquery": "3.5.1",
+        "qrcodejs": "1.0.0",
+        "sizzle": "2.3.5",
+        "streamsaver": "2.0.5",
+        "web-streams-polyfill": "2.0.2"
+      }
+    },
+    "node_modules/@popperjs/core": {
+      "version": "2.11.8",
+      "resolved": "https://registry.npmjs.org/@popperjs/core/-/core-2.11.8.tgz",
+      "integrity": "sha512-P1st0aksCrn9sGZhp8GMYwBnQsbvAWsZAX44oXNNvLHGqAOcoVxmjZiohstwQ7SqKnbR47akdNi+uleWD8+g6A==",
+      "license": "MIT"
+    },
+    "node_modules/bootstrap": {
+      "version": "5.3.2",
+      "resolved": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.2.tgz",
+      "integrity": "sha512-D32nmNWiQHo94BKHLmOrdjlL05q1c8oxbtBphQFb9Z5to6eGRDCm0QgeaZ4zFBHzfg2++rqa2JkqCcxDy0sH0g==",
+      "license": "MIT"
+    },
+    "node_modules/bootstrap-icons": {
+      "version": "1.13.1",
+      "resolved": "https://registry.npmjs.org/bootstrap-icons/-/bootstrap-icons-1.13.1.tgz",
+      "integrity": "sha512-ijombt4v6bv5CLeXvRWKy7CuM3TRTuPEuGaGKvTV5cz65rQSY8RQ2JcHt6b90cBBAC7s8fsf2EkQDldzCoXUjw==",
+      "license": "MIT"
+    },
+    "node_modules/clipboard": {
+      "version": "2.0.11",
+      "resolved": "https://registry.npmjs.org/clipboard/-/clipboard-2.0.11.tgz",
+      "integrity": "sha512-C+0bbOqkezLIsmWSvlsXS0Q0bmkugu7jcfMIACB+RDEntIzQIkdr148we28AfSloQLRdZlYL/QYyrq05j/3Faw==",
+      "license": "MIT"
+    },
+    "node_modules/core-js": {
+      "version": "3.9.0",
+      "resolved": "https://registry.npmjs.org/core-js/-/core-js-3.9.0.tgz",
+      "integrity": "sha512-PyFBJaLq93FlyYdsndE5VaueA9K5cNB7CGzeCj191YYLhkQM0gdZR2SKihM70oF0wdqKSKClv/tEBOpoRmdOVQ==",
+      "license": "MIT"
+    },
+    "node_modules/datatables.net": {
+      "version": "1.13.1",
+      "resolved": "https://registry.npmjs.org/datatables.net/-/datatables.net-1.13.1.tgz",
+      "integrity": "sha512-cX5dDHsbVdLLYKsWOSE0MvuGUcV88zU5dZ/taK2puJV6F9Fw0CFsP3+U/kr+qpDSFOBLWISRyM4Q9wWWovPTNg==",
+      "license": "MIT"
+    },
+    "node_modules/datatables.net-bs5": {
+      "version": "1.13.1",
+      "resolved": "https://registry.npmjs.org/datatables.net-bs5/-/datatables.net-bs5-1.13.1.tgz",
+      "integrity": "sha512-kNmvUc23FKmK+QNpPPlNYYy+L/OQmiheRT7kTsp3cxHbtXsV7d6u/5TMxT70HH2VvlUivrgRcEtye4Mp+8mbKw==",
+      "license": "MIT"
+    },
+    "node_modules/datatables.net-dt": {
+      "version": "1.13.1",
+      "resolved": "https://registry.npmjs.org/datatables.net-dt/-/datatables.net-dt-1.13.1.tgz",
+      "integrity": "sha512-J5ul/Y+Hpyfh8y02DKwgbmUij4e4R6bstnx4iYvY7FV2b2XuCP0Qow/Uuc0gtxDHSz2bTsoeRHqg4teoGftVDg==",
+      "license": "MIT"
+    },
+    "node_modules/datatables.net-fixedheader-bs5": {
+      "version": "3.3.1",
+      "resolved": "https://registry.npmjs.org/datatables.net-fixedheader-bs5/-/datatables.net-fixedheader-bs5-3.3.1.tgz",
+      "integrity": "sha512-o/u3GsPq9cdZ0dhdcbwayWIP3nzGAAPnB41n1V1KaQsIYitO4KNHZw4VafENVRValKeuRMvkdZt60LCTUIB/4A==",
+      "license": "MIT"
+    },
+    "node_modules/datatables.net-responsive-bs5": {
+      "version": "2.4.0",
+      "resolved": "https://registry.npmjs.org/datatables.net-responsive-bs5/-/datatables.net-responsive-bs5-2.4.0.tgz",
+      "integrity": "sha512-2kxigvftgVgdyH+BZ17jbR+BcWYZsacnlTt4PeOH/P98bMuqJKrziss7CLz/6qud/ehHdLEQTjMDoJddN9NfxA==",
+      "license": "MIT"
+    },
+    "node_modules/datatables.net-searchpanes-bs5": {
+      "version": "2.1.0",
+      "resolved": "https://registry.npmjs.org/datatables.net-searchpanes-bs5/-/datatables.net-searchpanes-bs5-2.1.0.tgz",
+      "integrity": "sha512-W3buWSnG9nML9CWJft7q8TQyJ6yKlyEf1YBC59YBm2xRlzM2GggRrUf7zbAgXIk3KB71tnR4se3MXr73AkEt5Q==",
+      "license": "MIT"
+    },
+    "node_modules/dropzone": {
+      "version": "5.9.2",
+      "resolved": "https://registry.npmjs.org/dropzone/-/dropzone-5.9.2.tgz",
+      "integrity": "sha512-5t2z51DzIsWDbTpwcJIvUlwxBbvcwdCApz0yb9ecKJwG155Xm92KMEZmHW1B0MzoXOKvFwdd0nPu5cpeVcvPHQ==",
+      "license": "MIT"
+    },
+    "node_modules/flatpickr": {
+      "version": "4.6.13",
+      "resolved": "https://registry.npmjs.org/flatpickr/-/flatpickr-4.6.13.tgz",
+      "integrity": "sha512-97PMG/aywoYpB4IvbvUJi0RQi8vearvU0oov1WW3k0WZPBMrTQVqekSX5CjSG/M4Q3i6A/0FKXC7RyAoAUUSPw==",
+      "license": "MIT"
+    },
+    "node_modules/jquery": {
+      "version": "3.5.1",
+      "resolved": "https://registry.npmjs.org/jquery/-/jquery-3.5.1.tgz",
+      "integrity": "sha512-XwIBPqcMn57FxfT+Go5pzySnm4KWkT1Tv7gjrpT1srtf8Weynl6R273VJ5GjkRb51IzMp5nbaPjJXMWeju2MKg==",
+      "license": "MIT"
+    },
+    "node_modules/qrcodejs": {
+      "version": "1.0.0",
+      "resolved": "https://registry.npmjs.org/qrcodejs/-/qrcodejs-1.0.0.tgz",
+      "integrity": "sha512-67rj3mMBhSBepaD57qENnltO+r8rSYlqM7HGThks/BiyDAkc86sLvkKqjkqPS5v13f7tvnt6dbEf3qt7zq+BCg==",
+      "license": "MIT"
+    },
+    "node_modules/sizzle": {
+      "version": "2.3.5",
+      "resolved": "https://registry.npmjs.org/sizzle/-/sizzle-2.3.5.tgz",
+      "integrity": "sha512-mncpQHS12IwzOpuMReKd2matojaS5M5Ofms96LUKOOg8S1M7jIh90OQyd2I6sBoHpxg/HoduOJNDTvRCmnm0YA==",
+      "license": "MIT"
+    },
+    "node_modules/streamsaver": {
+      "version": "2.0.5",
+      "resolved": "https://registry.npmjs.org/streamsaver/-/streamsaver-2.0.5.tgz",
+      "integrity": "sha512-KIWtBvi8A6FiFZGNSyuIZRZM6C8AvnWTiCx/TYa7so420vC5sQwcBKkdqInuGWoWMfeWy/P+/cRqMtWVf4RW9w==",
+      "license": "MIT"
+    },
+    "node_modules/web-streams-polyfill": {
+      "version": "2.0.2",
+      "resolved": "https://registry.npmjs.org/web-streams-polyfill/-/web-streams-polyfill-2.0.2.tgz",
+      "integrity": "sha512-ieGrNJWWtDD4ywBWWxqBh2OvHJL6KKFag63cxTEHcXKHyeLRhLcH6wI7gVhMVk3rDSDZLpZjGmgkDbL1RRDkPQ==",
+      "license": "MIT"
+    }
+  }
+}

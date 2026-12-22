@@ -1,0 +1,467 @@
+{
+  "upstream": "https://github.com/forceu/gokapi/tree/9a4b289c604198c05589e34314e889d2c25386d8",
+  "runtime": {
+    "url": "https://dl.google.com/go/go1.27.5.darwin-arm64.tar.gz",
+    "sha256": "fc3e42ad253316ca380b8c79650e5949a2070035240bcba14020400eef19d2b0",
+    "licenseSha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad",
+    "wasmExecSha256": "0c949f4996f9a89698e4b5c586de32249c3b69b7baadb64d220073cc04acba14"
+  },
+  "npm": {
+    "@popperjs/core": {
+      "version": "2.11.8",
+      "metadata": "https://registry.npmjs.org/@popperjs%2fcore/2.11.8",
+      "tarball": "https://registry.npmjs.org/@popperjs/core/-/core-2.11.8.tgz",
+      "record": "82f5f9623e631f9d7692ed16d06d994bf3c2abdeeac4e9a60db4d29984ecee89",
+      "sha256": "8e09bdfa912035668e62cea61321bce27cbd011b85672055db25d271bd63af49",
+      "integrity": "sha512-P1st0aksCrn9sGZhp8GMYwBnQsbvAWsZAX44oXNNvLHGqAOcoVxmjZiohstwQ7SqKnbR47akdNi+uleWD8+g6A==",
+      "license": "MIT",
+      "licenseFile": "package/LICENSE.md",
+      "licenseSha256": "bf67e2c9b7974543bb18ced3a0b37f53729aaff953b442dd89a3adaf90fd93e8",
+      "members": {
+        "package/lib/enums.js": "086a7301f1cf3f83306c96149b0567f98a348dd258a693ba83c70786755df84c",
+        "package/lib/dom-utils/getNodeName.js": "5dd3625ea7fc6c00559d575988c0f8d8d3a78ddb36c7544929181ea037a3748a",
+        "package/lib/dom-utils/getWindow.js": "3e76e1dc883b283100a6e8b9dad16b529006e509423f250126352c7cbc381bd6",
+        "package/lib/dom-utils/instanceOf.js": "d16d28b0de3d7151e0356429832d668efc515849f256bf3c41ed20baf1dadb77",
+        "package/lib/modifiers/applyStyles.js": "99a3070b335a00b5918a189aed054a406a55a7ac6478ead3cdda568b5f4e9bbc",
+        "package/lib/utils/getBasePlacement.js": "03d59389aec95bdcef34ae6535cf301c1c6bcc5f5d3bc38a07225058b6e9f256",
+        "package/lib/utils/math.js": "74f8519105dcd69d00523539a50b342932b63de0b4f86f7d36fe11043dde541f",
+        "package/lib/utils/userAgent.js": "47933880a9ae2c21896314d83b864eda21d9c40e858398049178bd57f6b2d413",
+        "package/lib/dom-utils/isLayoutViewport.js": "10240845c667ebe892003a384cb6b80de68e0c5e1eb8e9fda9acc99ab6f3c2d0",
+        "package/lib/dom-utils/getBoundingClientRect.js": "898036238a79e90728cf82166999569fc6e99a6c7e9283c611c78d9a8a0e61cd",
+        "package/lib/dom-utils/getLayoutRect.js": "32fbfa6791e4abf23d3c7d0598f6ab5a71b36ea80094e25f2d4fff15f4831e44",
+        "package/lib/dom-utils/contains.js": "44782eef6a54b0ec8b9f7fbef5858152812a408a6b576521a9db82394e2ea04b",
+        "package/lib/dom-utils/getComputedStyle.js": "e5eea602da99a00d0ca4ae8d5948a3ff24a9f737a3d0179cebb5845dad2c17b7",
+        "package/lib/dom-utils/isTableElement.js": "254d16e0c2ca9216ba271f2bb67681e023e6a83fe37905c103db2cf03f0d23b9",
+        "package/lib/dom-utils/getDocumentElement.js": "90b1d04869a3ab9b9f97c4187a75789ac64d9e197536c835897c2daa342ef11f",
+        "package/lib/dom-utils/getParentNode.js": "58b66021c6fc2777c3f70096fc774ced21325331591dcb0619f4972fb2dccdf8",
+        "package/lib/dom-utils/getOffsetParent.js": "ee40b626ea4d326a1c201b5e832e54ef144340b0bf2da26b2c8a081b18a5622a",
+        "package/lib/utils/getMainAxisFromPlacement.js": "05e4fb4f299eb28636e7a0543998ae2e1e2665ba508cf157baec90212ba85243",
+        "package/lib/utils/within.js": "71973a211d1a9bd3500977e90dbf34f00620638183db307e8107c3265cd9da06",
+        "package/lib/utils/mergePaddingObject.js": "ee4d20b372d6fa2f59bd3db3be03cca8334e1c62e48aec0b62a9b3e89fea3167",
+        "package/lib/utils/getFreshSideObject.js": "75b4105c96ec450a48aabdb2c3312fef9409bff8b48f8db5472e9c6eb3d67c73",
+        "package/lib/utils/expandToHashMap.js": "6311bd085b19434d282ead35f0b055e53b05f43d6087db6b9181209b821b14ec",
+        "package/lib/modifiers/arrow.js": "fad8745ef0cec2e9f29b28351d8930689f2419c4a39262f54fa1713301f215de",
+        "package/lib/utils/getVariation.js": "9f7e8d8220b3f7e7324ef196b9e7beab6f11999ebaf06ea50da2cf1647b72613",
+        "package/lib/modifiers/computeStyles.js": "1dc69d5213e5ad0777a380cb15fcd4d3237084f0b40a0db4fdeb203ff863ec6c",
+        "package/lib/modifiers/eventListeners.js": "6d10614b494320d1dd278b26c1707aa1f8191ef39875984cf1d51bac7cbfd9e9",
+        "package/lib/utils/getOppositePlacement.js": "da8c5eca0bfb47dc264b210bf898ff8fef6978a50f2156c07953f0f60b06ac84",
+        "package/lib/utils/getOppositeVariationPlacement.js": "cfe050ffd9cd04791b30010c65ce97db022678ca8446a2c000c72e4af1b96cd0",
+        "package/lib/dom-utils/getWindowScroll.js": "f69800ff6922ba9a967d7247e587f0ec9048ef5674523e17a428df43419f1f0f",
+        "package/lib/dom-utils/getWindowScrollBarX.js": "d1c58ddf75df61254077ee3a66564b8e9070c26b5f69a2eb6ff65ea7fb536827",
+        "package/lib/dom-utils/isScrollParent.js": "9cd30c21e4430f16e3dabc83c7d45af54a238cabbdf2201a1233bf04424ec169",
+        "package/lib/dom-utils/getScrollParent.js": "b72c8afb2d2b4f61c83c5414674b7a4fdade95d5e158f21519f32a60a0fb937e",
+        "package/lib/dom-utils/listScrollParents.js": "129a81b6681a9663513fafdc77e660d1bf4e303858b930642105b041c42ca063",
+        "package/lib/utils/rectToClientRect.js": "4ca3a45346846f7ae258725985596972dff818b6eeb406f1c8851f17783d9a08",
+        "package/lib/dom-utils/getClippingRect.js": "a080edbb637840ba2000bc5ef036d7bd1eb816339477ab7f6a5ab0bf819f01f8",
+        "package/lib/dom-utils/getViewportRect.js": "d214bcfbf9c40bdf33d6af6b06d27b95bfaf9cc8f1ea0d78ab374c88b8586f8a",
+        "package/lib/dom-utils/getDocumentRect.js": "0f1019d09ca7b81a9603f17d1e04aadfd406dead7c8312c172f75b94efb8e6b3",
+        "package/lib/utils/computeOffsets.js": "384b1106a643ea4b6eb6e93c4c2620847e6be982ba2879dfb743a97b42c494a1",
+        "package/lib/utils/detectOverflow.js": "14e77225787d5de1f01e68cfee18a38efec8eb8176427c43332b63a9d9d91c07",
+        "package/lib/utils/computeAutoPlacement.js": "3428e76ca879e1c4c9460f85d353ea86b79f46a0352e6be8f720b26f5c04da32",
+        "package/lib/modifiers/flip.js": "bbc932e69fec06f8f91d53e6bb32925df65a5816d4a2406cf97ed4545efd0cb6",
+        "package/lib/modifiers/hide.js": "259ad59cefcfd33be71822653c7135440c8f0084bdc889e3671d4668a1ec2be8",
+        "package/lib/modifiers/offset.js": "6e99824040b6fe242f7c0dc892b880da15c1b62332805e1d590ee809d70090a9",
+        "package/lib/modifiers/popperOffsets.js": "6bb3b09cc35762c59092c17e2b4d7fc8d1ebdab5dff23e298f2fd5f607c5ad7f",
+        "package/lib/modifiers/preventOverflow.js": "0070d3663d0dfb74239970302a2833ef7fc952341dfc438c7d208b0f0626924d",
+        "package/lib/utils/getAltAxis.js": "90441cdf16c770891f40c523c18faa65d53afdafcf43216cb60b2835f8aca917",
+        "package/lib/dom-utils/getCompositeRect.js": "a9899d556c805da74d7d795e04d9397fba00c5b18013548fb5f8d977bc852a60",
+        "package/lib/dom-utils/getNodeScroll.js": "b555e6fec6fba79f6769356873591964f6ce766f9733072964a3775eb251d7fe",
+        "package/lib/dom-utils/getHTMLElementScroll.js": "6f4dc8c434a0a505a9f31f348bea11917b819704d199c47c75695827c13c896e",
+        "package/lib/utils/orderModifiers.js": "90184ede782ffb1021583397e16507f73960cd93d2bde80b7b42d111f616b84f",
+        "package/lib/createPopper.js": "f9939ec81f7feaec3131624f824e6417ab944c06029d977ae7a818feb6ec6f27",
+        "package/lib/utils/debounce.js": "30bce1b3ef4b3153a3c455bf48d8d17c8f7a6b062298b300520573b5d4ce88b7",
+        "package/lib/utils/mergeByName.js": "c5c562283381de46b56107ed19e2a344c57a0c3ac115afc9d375aa1dcfa9be1c",
+        "package/lib/popper-lite.js": "74b3f8baa7b206ec62875e5a4a3fdee7cc862e20ed41264238c5180d7e66d765",
+        "package/lib/popper.js": "24263c9d2dad6c3aaf208b58ac10994dbb3a83bb0e2e81297a17d0015ed7f6fc"
+      }
+    },
+    "bootstrap": {
+      "version": "5.3.2",
+      "metadata": "https://registry.npmjs.org/bootstrap/5.3.2",
+      "tarball": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.2.tgz",
+      "record": "9eabcad1d7ebfc659cdc446d771dcc4d3a50d185581145ca6a90bb9e7708c579",
+      "sha256": "6eeae8894f91f0a557f1bbe0ad8eb104bba7a4d8fb1164e37f3113614ebb6c7f",
+      "integrity": "sha512-D32nmNWiQHo94BKHLmOrdjlL05q1c8oxbtBphQFb9Z5to6eGRDCm0QgeaZ4zFBHzfg2++rqa2JkqCcxDy0sH0g==",
+      "license": "MIT",
+      "licenseFile": "package/LICENSE",
+      "licenseSha256": "3d0b0c88216e4752b9afd3d24e36faaf27873b5a45a61458bb3c83e794c26832",
+      "members": {
+        "package/dist/css/bootstrap.min.css": "3017df4a76db5f01c2b99b603d88b03106df13bcfe18e67b7c13c2341d3a67df",
+        "package/dist/css/bootstrap.min.css.map": "8c99b4ed590bd40f66742bfaebfb26775ca803d88273b87b9df9f9dc05f7f1c7",
+        "package/dist/css/bootstrap.rtl.min.css": "a41c8fdd38fd19a8440c0e6434b3047049e6a47396dd4c3f26609523436ec91d",
+        "package/dist/css/bootstrap.rtl.min.css.map": "a24f8c745b82aee7fae50fd8471ea7e27417e6d20219c0159d2a592c3ec02eae",
+        "package/dist/js/bootstrap.bundle.min.js": "82f64f62bb03c1bc1824b0f9c9e05f70dba33e146818e63cdf5c306c8cf3dedd",
+        "package/dist/js/bootstrap.bundle.min.js.map": "19a5b0b88d24d6b154c4462896c9631c0b317d71f22eebbf0b9e405db4351fd1"
+      }
+    },
+    "bootstrap-icons": {
+      "version": "1.13.1",
+      "metadata": "https://registry.npmjs.org/bootstrap-icons/1.13.1",
+      "tarball": "https://registry.npmjs.org/bootstrap-icons/-/bootstrap-icons-1.13.1.tgz",
+      "record": "c3178d106c886c45a03d5f3b10e3bb8000878ff475f8358a8edf155bb411d87e",
+      "sha256": "5ec2a52a7de279ac2f26d193dd5748343ec00ba613413bd5ab9202b36d06a8e2",
+      "integrity": "sha512-ijombt4v6bv5CLeXvRWKy7CuM3TRTuPEuGaGKvTV5cz65rQSY8RQ2JcHt6b90cBBAC7s8fsf2EkQDldzCoXUjw==",
+      "license": "MIT",
+      "licenseFile": "package/LICENSE",
+      "licenseSha256": "0fb3e11bd57e896c5a512afd64864d28a37de45d19835016c87ca1ad19ead969",
+      "members": {
+        "package/LICENSE": "0fb3e11bd57e896c5a512afd64864d28a37de45d19835016c87ca1ad19ead969",
+        "package/font/bootstrap-icons.min.css": "a5d6387a32ca3baec4d02336b5b3edab50c9dd518355576a011ea3dd9c1d884e",
+        "package/font/fonts/bootstrap-icons.woff": "f55513b7b591cb84a3b87ff0e34ea24d4831d6fedc22e54b911ca64b5b544a15",
+        "package/font/fonts/bootstrap-icons.woff2": "6c75710364a1ca5604267716f6d28997b26319fdb078cf11e0b42ab66ff2ea61"
+      }
+    },
+    "clipboard": {
+      "version": "2.0.11",
+      "metadata": "https://registry.npmjs.org/clipboard/2.0.11",
+      "tarball": "https://registry.npmjs.org/clipboard/-/clipboard-2.0.11.tgz",
+      "record": "b41d4276da83e88f024f1229ff5085ad9b751507905957def42161aa7a7a12f3",
+      "sha256": "735f1b1e9ac7266401ed5f72728738007599ce6e1f3b14e490dab8b0fd1b653f",
+      "integrity": "sha512-C+0bbOqkezLIsmWSvlsXS0Q0bmkugu7jcfMIACB+RDEntIzQIkdr148we28AfSloQLRdZlYL/QYyrq05j/3Faw==",
+      "license": "MIT",
+      "licenseFile": "package/LICENSE",
+      "licenseSha256": "a798e7b5fa604117d52d607e05f1cbac3b2fa5da087837f412a1a3c866b4b748",
+      "members": {
+        "package/dist/clipboard.min.js": "e17a1d816e13c0826e0ed7febfabc3277f45571234bde0bf9120829a7169edc9"
+      }
+    },
+    "core-js": {
+      "version": "3.9.0",
+      "metadata": "https://registry.npmjs.org/core-js/3.9.0",
+      "tarball": "https://registry.npmjs.org/core-js/-/core-js-3.9.0.tgz",
+      "record": "257dea71fd4105c38fd98aa11458c3d5a0c439aa0d61a31b649d69f1e07ddbd0",
+      "sha256": "3e9c7c25141b51da4525ae43cfd509dc95048c9f5188e168f5ba1794f2170343",
+      "integrity": "sha512-PyFBJaLq93FlyYdsndE5VaueA9K5cNB7CGzeCj191YYLhkQM0gdZR2SKihM70oF0wdqKSKClv/tEBOpoRmdOVQ==",
+      "license": "MIT",
+      "licenseFile": "package/LICENSE",
+      "licenseSha256": "153d958ab424a0b0e01d39ca7d77a450541aa0dbf796693c7489cf5c05decfa4",
+      "members": {
+        "package/internals/shared.js": "943f6d0c0b79a19e3b94bf32e3eef65a389e92d09ea8fd3857843e10d4c85afc"
+      }
+    },
+    "datatables.net": {
+      "version": "1.13.1",
+      "metadata": "https://registry.npmjs.org/datatables.net/1.13.1",
+      "tarball": "https://registry.npmjs.org/datatables.net/-/datatables.net-1.13.1.tgz",
+      "record": "2bd9486af8b749e5f566ab160d587f20612ebfbd536ef551b01deda573ff0fd2",
+      "sha256": "aea37bde0fc265511b4f20feb5acf022766a20285d3c351118d375a2d7534da8",
+      "integrity": "sha512-cX5dDHsbVdLLYKsWOSE0MvuGUcV88zU5dZ/taK2puJV6F9Fw0CFsP3+U/kr+qpDSFOBLWISRyM4Q9wWWovPTNg==",
+      "license": "MIT",
+      "licenseFile": "package/License.txt",
+      "licenseSha256": "62b5fdd54371b4f6bd07a60dbc78b38814f49a8028213f540dc2733cad605382",
+      "members": {
+        "package/js/jquery.dataTables.min.js": "6f830166d5fb7244d69ff70d5503c15611f407f9d664e8b1c62926bc5652ac96"
+      }
+    },
+    "datatables.net-bs5": {
+      "version": "1.13.1",
+      "metadata": "https://registry.npmjs.org/datatables.net-bs5/1.13.1",
+      "tarball": "https://registry.npmjs.org/datatables.net-bs5/-/datatables.net-bs5-1.13.1.tgz",
+      "record": "0f1af110d3a69d697940c23f030d2099dde2dba13c38a7eed38929ec0f667dab",
+      "sha256": "bba35c4b017f49247d564424f681af4516171974a45e54abd376f75a25234208",
+      "integrity": "sha512-kNmvUc23FKmK+QNpPPlNYYy+L/OQmiheRT7kTsp3cxHbtXsV7d6u/5TMxT70HH2VvlUivrgRcEtye4Mp+8mbKw==",
+      "license": "MIT",
+      "licenseFile": "package/License.txt",
+      "licenseSha256": "62b5fdd54371b4f6bd07a60dbc78b38814f49a8028213f540dc2733cad605382",
+      "members": {
+        "package/css/dataTables.bootstrap5.min.css": "abcf0d1c783b8528564811aa7cb5107eeeeca85a29ee12762b0e8971f0841913"
+      }
+    },
+    "datatables.net-dt": {
+      "version": "1.13.1",
+      "metadata": "https://registry.npmjs.org/datatables.net-dt/1.13.1",
+      "tarball": "https://registry.npmjs.org/datatables.net-dt/-/datatables.net-dt-1.13.1.tgz",
+      "record": "eeaaf5e576cb4604585b74688095e1fa7c89aa7d1571b19d202e7e78a93fc803",
+      "sha256": "6520d1ac6b646bdc0f7dc4ed2acce6f61f8f55e2a9729dc266c8866d7be52da2",
+      "integrity": "sha512-J5ul/Y+Hpyfh8y02DKwgbmUij4e4R6bstnx4iYvY7FV2b2XuCP0Qow/Uuc0gtxDHSz2bTsoeRHqg4teoGftVDg==",
+      "license": "MIT",
+      "licenseFile": "package/License.txt",
+      "licenseSha256": "62b5fdd54371b4f6bd07a60dbc78b38814f49a8028213f540dc2733cad605382",
+      "members": {
+        "package/js/dataTables.dataTables.min.js": "95fb7d166cf50bf421c9c4ede3284c96c715ebd34f5ad17272692207f7f78b03"
+      }
+    },
+    "datatables.net-fixedheader-bs5": {
+      "version": "3.3.1",
+      "metadata": "https://registry.npmjs.org/datatables.net-fixedheader-bs5/3.3.1",
+      "tarball": "https://registry.npmjs.org/datatables.net-fixedheader-bs5/-/datatables.net-fixedheader-bs5-3.3.1.tgz",
+      "record": "c4991fb41863099baf31584d9f82843201bd1ba24fbb5cb53e0cb9d7f408ebcf",
+      "sha256": "5eefbd11ecc156dba885ef36db97f90b0dae69b7ba19db16a1f788d201cdc122",
+      "integrity": "sha512-o/u3GsPq9cdZ0dhdcbwayWIP3nzGAAPnB41n1V1KaQsIYitO4KNHZw4VafENVRValKeuRMvkdZt60LCTUIB/4A==",
+      "license": "MIT",
+      "licenseFile": "package/License.txt",
+      "licenseSha256": "62b5fdd54371b4f6bd07a60dbc78b38814f49a8028213f540dc2733cad605382",
+      "members": {
+        "package/css/fixedHeader.bootstrap5.min.css": "fead67cf341e0d3a9483538b75293ec8309784a552b5deb8114942cd2d0dc7f2"
+      }
+    },
+    "datatables.net-responsive-bs5": {
+      "version": "2.4.0",
+      "metadata": "https://registry.npmjs.org/datatables.net-responsive-bs5/2.4.0",
+      "tarball": "https://registry.npmjs.org/datatables.net-responsive-bs5/-/datatables.net-responsive-bs5-2.4.0.tgz",
+      "record": "7bce9b8237b78b0d2dca650473ed1ed0ef7d8ebf17963afe0d358ae537d72272",
+      "sha256": "2f5b675e7065ce5884ea57c151f17ede04e5ad09412b146b07014079ffdc2204",
+      "integrity": "sha512-2kxigvftgVgdyH+BZ17jbR+BcWYZsacnlTt4PeOH/P98bMuqJKrziss7CLz/6qud/ehHdLEQTjMDoJddN9NfxA==",
+      "license": "MIT",
+      "licenseFile": "package/License.txt",
+      "licenseSha256": "62b5fdd54371b4f6bd07a60dbc78b38814f49a8028213f540dc2733cad605382",
+      "members": {
+        "package/css/responsive.bootstrap5.min.css": "e76e1af7a1435bd1d58b5191bc9d842b06a236c772211f72d56d2e9a6f9164be"
+      }
+    },
+    "datatables.net-searchpanes-bs5": {
+      "version": "2.1.0",
+      "metadata": "https://registry.npmjs.org/datatables.net-searchpanes-bs5/2.1.0",
+      "tarball": "https://registry.npmjs.org/datatables.net-searchpanes-bs5/-/datatables.net-searchpanes-bs5-2.1.0.tgz",
+      "record": "4d34746e55b481ec7d4d91ab2fa8d8ba27a8f380faf885aca4dba2bc31257d21",
+      "sha256": "b1aa15505f287dc59eeebb4abc70d5ecd048799641127f1e52041f62bb79f7b6",
+      "integrity": "sha512-W3buWSnG9nML9CWJft7q8TQyJ6yKlyEf1YBC59YBm2xRlzM2GggRrUf7zbAgXIk3KB71tnR4se3MXr73AkEt5Q==",
+      "license": "MIT",
+      "licenseFile": "package/License.txt",
+      "licenseSha256": "62b5fdd54371b4f6bd07a60dbc78b38814f49a8028213f540dc2733cad605382",
+      "members": {
+        "package/css/searchPanes.bootstrap5.min.css": "3a1285f6d75a0dca54871801af2eb6afd378be90816f8042a3dd2ada99ee7def"
+      }
+    },
+    "dropzone": {
+      "version": "5.9.2",
+      "metadata": "https://registry.npmjs.org/dropzone/5.9.2",
+      "tarball": "https://registry.npmjs.org/dropzone/-/dropzone-5.9.2.tgz",
+      "record": "6f527eb63bb0e297e262a9274b18e5e7add4d78951b8733e26fcdaf8ada6e078",
+      "sha256": "3f5a46d160faec41c834f00379444fe172b5b7793c3a4230307941728bd1a8f1",
+      "integrity": "sha512-5t2z51DzIsWDbTpwcJIvUlwxBbvcwdCApz0yb9ecKJwG155Xm92KMEZmHW1B0MzoXOKvFwdd0nPu5cpeVcvPHQ==",
+      "license": "MIT",
+      "licenseFile": "package/LICENSE",
+      "licenseSha256": "744059f699d553f3f43f6aa17e40ea23c21e8346d81bb724450786ebfb5e0bc2",
+      "members": {
+        "package/dist/min/dropzone.min.js": "de5cce39b2e0f38fb58e9fe4602396c07a33d115f83f4c99004e4f6165b38c9e",
+        "package/dist/min/dropzone.min.css": "9ff0aecab9bebf5e4d8a6d2627666b1251e50a4f2b689b3fe7b59e0ac2330ebe"
+      }
+    },
+    "flatpickr": {
+      "version": "4.6.13",
+      "metadata": "https://registry.npmjs.org/flatpickr/4.6.13",
+      "tarball": "https://registry.npmjs.org/flatpickr/-/flatpickr-4.6.13.tgz",
+      "record": "9d46fe48952d7ae968275e571e7d47d823d09c3071d48aab1810ef4509fb6be9",
+      "sha256": "912da5a92aea3447d39ab83d83706c004c999ee9b013a6267fab3d8710e8a7a8",
+      "integrity": "sha512-97PMG/aywoYpB4IvbvUJi0RQi8vearvU0oov1WW3k0WZPBMrTQVqekSX5CjSG/M4Q3i6A/0FKXC7RyAoAUUSPw==",
+      "license": "MIT",
+      "licenseFile": "package/LICENSE.md",
+      "licenseSha256": "5fd57afc3905651175947ae44818e91ffcf5b605e4c88fac42d9700243bd9095",
+      "members": {
+        "package/dist/flatpickr.min.js": "1eeab1cb779471a0b0aaa93dd91c2eb1aa537d696f01ab05ea9dabc55e8525a1",
+        "package/dist/flatpickr.min.css": "1b34a42552c96f10e4dfaaa4a367276b03868aacff63c1ac42ffe331352bc754",
+        "package/dist/themes/dark.css": "47798b76a38ac3a62b1ae658c566e0ed3b4cbcb115173ae620f0db8952f93612"
+      }
+    },
+    "jquery": {
+      "version": "3.5.1",
+      "metadata": "https://registry.npmjs.org/jquery/3.5.1",
+      "tarball": "https://registry.npmjs.org/jquery/-/jquery-3.5.1.tgz",
+      "record": "cd5d6bdd2d1a14f00cc6458e8992b54ca60a9f5bc63f975f720a191b9bb34f8d",
+      "sha256": "fd0777746021f1955e1c1fc37abfc1c8fef902ede842640672a594d022f8fe39",
+      "integrity": "sha512-XwIBPqcMn57FxfT+Go5pzySnm4KWkT1Tv7gjrpT1srtf8Weynl6R273VJ5GjkRb51IzMp5nbaPjJXMWeju2MKg==",
+      "license": "MIT",
+      "licenseFile": "package/LICENSE.txt",
+      "licenseSha256": "1ff603118efdb313799567cb4a408594954384f40843ca6f29c596f5b1f8907d",
+      "members": {
+        "package/dist/jquery.min.js": "f7f6a5894f1d19ddad6fa392b2ece2c5e578cbf7da4ea805b6885eb6985b6e3d",
+        "package/dist/jquery.js": "416a3b2c3bf16d64f6b5b6d0f7b079df2267614dd6847fc2f3271b4409233c37",
+        "package/external/sizzle/dist/sizzle.js": "d7b064401ae3350fa03becb89c51c44340f0e8998cc092e76e874619f09f7818",
+        "package/external/sizzle/dist/sizzle.min.js": "4ca2c5f6d9b38a4fc2218a743b4d9b5496bc617f937edce1e4bf23fa3a9a7b54",
+        "package/external/sizzle/LICENSE.txt": "a078a8f80016416042c2e5f04dbb7f499f0f6deebb086511f3a3b72633a2d761"
+      }
+    },
+    "qrcodejs": {
+      "version": "1.0.0",
+      "metadata": "https://registry.npmjs.org/qrcodejs/1.0.0",
+      "tarball": "https://registry.npmjs.org/qrcodejs/-/qrcodejs-1.0.0.tgz",
+      "record": "6803dfa08c540512ae0d5382fed7d89ec04183842d2bd9f72f9ce8870229e1b1",
+      "sha256": "0b2132a6debfbcf389dc2601b513788fb1e6ec304c87a37917c9ba6e591502c3",
+      "integrity": "sha512-67rj3mMBhSBepaD57qENnltO+r8rSYlqM7HGThks/BiyDAkc86sLvkKqjkqPS5v13f7tvnt6dbEf3qt7zq+BCg==",
+      "license": "MIT",
+      "licenseFile": "package/LICENSE",
+      "licenseSha256": "036eb2ba30ccb140d99a9acab6e077a76bbc492ddc21c041a85103ea6769fc83",
+      "members": {
+        "package/qrcode.min.js": "c541ef06327885a8415bca8df6071e14189b4855336def4f36db54bde8484f36",
+        "package/qrcode.js": "f3f78b1fabdbaa28e135f2f46817f8ac6d19d05cde9cd6d86ee47657fcd221b1"
+      }
+    },
+    "sizzle": {
+      "version": "2.3.5",
+      "metadata": "https://registry.npmjs.org/sizzle/2.3.5",
+      "tarball": "https://registry.npmjs.org/sizzle/-/sizzle-2.3.5.tgz",
+      "record": "94e681a0f63ebaa9ce5fc668bcfc1da07f93810974a1e034944110d6b6eaf23c",
+      "sha256": "568ac2831317b9b8460d2796638757ed02ab04844951867a52dcca2c8639d078",
+      "integrity": "sha512-mncpQHS12IwzOpuMReKd2matojaS5M5Ofms96LUKOOg8S1M7jIh90OQyd2I6sBoHpxg/HoduOJNDTvRCmnm0YA==",
+      "license": "MIT",
+      "licenseFile": "package/LICENSE.txt",
+      "licenseSha256": "a078a8f80016416042c2e5f04dbb7f499f0f6deebb086511f3a3b72633a2d761",
+      "members": {
+        "package/dist/sizzle.js": "d7b064401ae3350fa03becb89c51c44340f0e8998cc092e76e874619f09f7818",
+        "package/dist/sizzle.min.js": "4ca2c5f6d9b38a4fc2218a743b4d9b5496bc617f937edce1e4bf23fa3a9a7b54",
+        "package/LICENSE.txt": "a078a8f80016416042c2e5f04dbb7f499f0f6deebb086511f3a3b72633a2d761"
+      }
+    },
+    "streamsaver": {
+      "version": "2.0.5",
+      "metadata": "https://registry.npmjs.org/streamsaver/2.0.5",
+      "tarball": "https://registry.npmjs.org/streamsaver/-/streamsaver-2.0.5.tgz",
+      "record": "93ada683de9405493dba68c23067a956faa997edde8f085c705f05de4af8157f",
+      "sha256": "ed671148d44bb596003d1cfc816eb2509e020e27c594a5932c42d6ac4221201f",
+      "integrity": "sha512-KIWtBvi8A6FiFZGNSyuIZRZM6C8AvnWTiCx/TYa7so420vC5sQwcBKkdqInuGWoWMfeWy/P+/cRqMtWVf4RW9w==",
+      "license": "MIT",
+      "licenseFile": "package/LICENSE",
+      "licenseSha256": "798a0512f56a1ea0b3c2e7cb0c25ab703f90e0417e4ecad88014e4b1fd1b2b16",
+      "members": {
+        "package/sw.js": "74d7d66a7012ead900cbe13953ecf918255b6c8288050a0fd1395a8c3c374570",
+        "package/StreamSaver.js": "41b53fd3177f715629c5aade0ad225ab4401ddd8acf86ca444e47e4d454b07de",
+        "package/mitm.html": "abc6c853b214aebc57d1abb5d384ce323483119daf813b0ec5f8289f46968e69"
+      }
+    },
+    "web-streams-polyfill": {
+      "version": "2.0.2",
+      "metadata": "https://registry.npmjs.org/web-streams-polyfill/2.0.2",
+      "tarball": "https://registry.npmjs.org/web-streams-polyfill/-/web-streams-polyfill-2.0.2.tgz",
+      "record": "4d123bca50e6e8965d6939bd82ed428c87c0c924e4a4a5e5de3a468de1cca89a",
+      "sha256": "290465fdb4aed0c84f3b1df8b2ba472c4c86dc86a14faab5b426f976e74f1e92",
+      "integrity": "sha512-ieGrNJWWtDD4ywBWWxqBh2OvHJL6KKFag63cxTEHcXKHyeLRhLcH6wI7gVhMVk3rDSDZLpZjGmgkDbL1RRDkPQ==",
+      "license": "MIT",
+      "licenseFile": "package/LICENSE",
+      "licenseSha256": "eab1b4694f42bebfdb5ccc9c4eacc8e5b78d6bad136e48af57010b2b9fdab545",
+      "members": {
+        "package/dist/ponyfill.js": "71037540957d86a5226328dc8842374839cc7292942eb5ed29a245450b63d0f3"
+      }
+    }
+  },
+  "retainedInStatic": {
+    "assets/dist/css/bootstrap.min.css": {
+      "sha256": "3017df4a76db5f01c2b99b603d88b03106df13bcfe18e67b7c13c2341d3a67df",
+      "source": "bootstrap@5.3.2"
+    },
+    "assets/dist/css/bootstrap.min.css.map": {
+      "sha256": "8c99b4ed590bd40f66742bfaebfb26775ca803d88273b87b9df9f9dc05f7f1c7",
+      "source": "bootstrap@5.3.2"
+    },
+    "assets/dist/css/bootstrap.rtl.min.css": {
+      "sha256": "a41c8fdd38fd19a8440c0e6434b3047049e6a47396dd4c3f26609523436ec91d",
+      "source": "bootstrap@5.3.2"
+    },
+    "assets/dist/css/bootstrap.rtl.min.css.map": {
+      "sha256": "a24f8c745b82aee7fae50fd8471ea7e27417e6d20219c0159d2a592c3ec02eae",
+      "source": "bootstrap@5.3.2"
+    },
+    "assets/dist/js/bootstrap.bundle.min.js": {
+      "sha256": "82f64f62bb03c1bc1824b0f9c9e05f70dba33e146818e63cdf5c306c8cf3dedd",
+      "source": "bootstrap@5.3.2"
+    },
+    "assets/dist/js/bootstrap.bundle.min.js.map": {
+      "sha256": "19a5b0b88d24d6b154c4462896c9631c0b317d71f22eebbf0b9e405db4351fd1",
+      "source": "bootstrap@5.3.2"
+    },
+    "assets/dist/icons/bootstrap-icons.min.css": {
+      "sha256": "f37753b822057fffe0c391f2448a50c81102fda70d973bbbbccfe0ac668065c6",
+      "source": "bootstrap-icons@1.13.1 plus a final LF"
+    },
+    "assets/dist/icons/fonts/bootstrap-icons.woff": {
+      "sha256": "f55513b7b591cb84a3b87ff0e34ea24d4831d6fedc22e54b911ca64b5b544a15",
+      "source": "bootstrap-icons@1.13.1"
+    },
+    "assets/dist/icons/fonts/bootstrap-icons.woff2": {
+      "sha256": "6c75710364a1ca5604267716f6d28997b26319fdb078cf11e0b42ab66ff2ea61",
+      "source": "bootstrap-icons@1.13.1"
+    },
+    "assets/dist/js/qrcode.min.js": {
+      "sha256": "7ce71906192b4a8bb2601599413a8740e9666c99486010fd42cf2a521cd02ff7",
+      "source": "qrcodejs@1.0.0 plus a final LF"
+    },
+    "assets/dist/js/clipboard.min.js": {
+      "sha256": "e17a1d816e13c0826e0ed7febfabc3277f45571234bde0bf9120829a7169edc9",
+      "source": "clipboard@2.0.11"
+    },
+    "assets/dist/js/jquery.min.js": {
+      "sha256": "f7f6a5894f1d19ddad6fa392b2ece2c5e578cbf7da4ea805b6885eb6985b6e3d",
+      "source": "jquery@3.5.1 including Sizzle 2.3.5"
+    },
+    "assets/dist/js/flatpickr.min.js": {
+      "sha256": "1eeab1cb779471a0b0aaa93dd91c2eb1aa537d696f01ab05ea9dabc55e8525a1",
+      "source": "flatpickr@4.6.13"
+    },
+    "assets/dist/css/flatpickr.min.css": {
+      "sha256": "1b34a42552c96f10e4dfaaa4a367276b03868aacff63c1ac42ffe331352bc754",
+      "source": "flatpickr@4.6.13"
+    },
+    "assets/dist/css/datatables.min.css": {
+      "sha256": "e73f03ff62b2477ad4709d6a67d9c747379ebaeb68441be5ad9907f4f9025ec4",
+      "source": "DataTables downloader comment and four -bs5 stylesheets separated by two LF"
+    },
+    "assets/dist/js/dropzone.min.js": {
+      "sha256": "93d3eeb9a1d54943b405d47d62cafb9042ef686fe1d8794ba0cfaf52925e51a4",
+      "source": "dropzone@5.9.2 including core-js@3.9.0 with Gokapi zero-byte upload and parallel chunk changes and final LF"
+    },
+    "assets/dist/css/dropzone.min.v2.css": {
+      "sha256": "fe28568ee67f976a2e0688bbf13b2711b23506031db6afc1e0f3263ef15e667f",
+      "source": "dropzone@5.9.2 with Gokapi layout and drag-hover style omissions and final LF"
+    },
+    "serviceworker/sw.js": {
+      "sha256": "74d7d66a7012ead900cbe13953ecf918255b6c8288050a0fd1395a8c3c374570",
+      "source": "streamsaver@2.0.5"
+    },
+    "serviceworker/index.html": {
+      "sha256": "bd3195d36ca5d1929fa8b831d79f4c0ede603dbd8505f89e693d3bb17e3aab5f",
+      "source": "streamsaver@2.0.5 mitm.html with Gokapi worker registration error handling, HTML and comments"
+    }
+  },
+  "updatedInWeb": {
+    "static/assets/THIRD-PARTY-NOTICES.txt": {
+      "prior": null,
+      "sha256": "3eb5ce3cdea3f7cbcc77140c630b098f3a0a81d80a196cc66ebc5c7502866644",
+      "source": "Verbatim license texts with LF line endings and package headers"
+    },
+    "static/assets/dist/icons/LICENSE": {
+      "prior": "0623348b57e817b6897c41b6065380b599d5befe2839d83270566c605e430441",
+      "sha256": "0fb3e11bd57e896c5a512afd64864d28a37de45d19835016c87ca1ad19ead969",
+      "source": "bootstrap-icons@1.13.1 LICENSE replaces the older notice"
+    },
+    "static/assets/dist/css/flatpickr.dark.min.css": {
+      "prior": "5b3145890bf45677a63d80d917ab9a4c7b8c7f9302df2cdf6d59193023d13f03",
+      "sha256": "47798b76a38ac3a62b1ae658c566e0ed3b4cbcb115173ae620f0db8952f93612",
+      "source": "flatpickr@4.6.13 dist/themes/dark.css"
+    },
+    "static/assets/dist/js/datatables.min.js": {
+      "prior": "62e77bf33c764110dc0ff3f1ae843da2856cac5cb852abd872fb3fe4035b5dc9",
+      "sha256": "bd3ce3ab522ea626e5acb85709cc26e6ac66f6076a1718a0494eb60f0e15749b",
+      "source": "datatables.net@1.13.1 followed by datatables.net-dt@1.13.1, two LF between members and a final LF"
+    },
+    "static/js/min/polyfill.min.js": {
+      "prior": "e79e4b52e72ef47e648b626a5b47fd00998dd3c3f9e0eb4c0b7539f542c8553a",
+      "sha256": "cf63e301ea24192837a6e8adf1a0d475c5ebc138373bb264ce02214ddafdc44d",
+      "source": "web-streams-polyfill@2.0.2 dist/ponyfill.js with LF and unavailable map reference omitted"
+    },
+    "static/js/streamsaver.js": {
+      "prior": "a110f78e0b092481dc372901c4d57ae50681d773bc9d55e62356f9a22f17e24b",
+      "sha256": "12bc58c54e9f7b02e1ae5f021f233409e17c4df8b6e8ae230c9c180390229715",
+      "source": "streamsaver@2.0.5 with Gokapi cancellation and spelling changes, bundled worker only"
+    },
+    "static/js/min/streamsaver.min.js": {
+      "prior": "324ee63ac497fa81dca72d362659b54742feee11237f6c2aaa82919335849cbe",
+      "sha256": "12bc58c54e9f7b02e1ae5f021f233409e17c4df8b6e8ae230c9c180390229715",
+      "source": "streamsaver@2.0.5 with Gokapi cancellation and spelling changes, bundled worker only"
+    },
+    "templates/html_download.tmpl": {
+      "prior": "756ef09d346d7d9e79588662e650b0d06f7a8c6b3b52a6329cc6b64cf57b1c43",
+      "sha256": "bc02c4c09e572a5864d56af9692f3d6ae3bfcba175faac23bd33d171b39cd216",
+      "source": "Only load the bundled service worker, remove the external copy fallback"
+    },
+    "static/js/all_public.js": {
+      "prior": "2b35c6e063df71fa1abfea6bf2dedc777581c69eb50b77a3e9cc8b4b2ed2eb14",
+      "sha256": "452f021cf5082ae00415c37190f821db811bd96d2186c786e1d14f50bcc24ab9",
+      "source": "Gokapi 2.2.4 with the old WebToolkit codec replaced by native encode-only UTF-8 and Base64"
+    },
+    "static/js/min/all_public.min.js": {
+      "prior": "0e481f512fd4a133b568cedb4ece5a0928aa84587a554e67ebb35eafcd4224ae",
+      "sha256": "e88eb759d8f0a77c24442fe17f8475e4d13d6307be49fbb7fa7c065f98ebe561",
+      "source": "Gokapi 2.2.4 with the old WebToolkit codec replaced by native encode-only UTF-8 and Base64"
+    }
+  }
+}
